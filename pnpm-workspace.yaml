@@ -5,7 +5,6 @@ minimumReleaseAgeStrict: true
 # Dependencies allowed to run install scripts.
 allowBuilds:
   sharp: true
-  unrs-resolver: true
 
 # Fail the install on an unsupported Node or pnpm version.
 engineStrict: true
