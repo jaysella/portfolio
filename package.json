@@ -1,41 +1,41 @@
 {
-  "name": "portfolio",
-  "version": "0.1.0",
-  "private": true,
-  "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint ."
-  },
-  "dependencies": {
-    "@radix-ui/react-icons": "^1.3.2",
-    "@stitches/react": "^1.2.8",
-    "lucide-react": "^1.96.0",
-    "moment": "^2.31.0",
-    "motion": "^15.0.3",
-    "next": "16.5.3",
-    "react": "19.3.1",
-    "react-dom": "19.3.1"
-  },
-  "devDependencies": {
-    "@types/node": "^24.19.5",
-    "@types/react": "19.3.4",
-    "@types/react-dom": "19.3.0",
-    "eslint": "^9.39.5",
-    "eslint-config-next": "16.5.3",
-    "typescript": "~6.0.3"
-  },
-  "packageManager": "pnpm@12.31.0+sha512.90cdfee8c65ef9820815252693b0ca14d16bb15283fb5729d82b37dc33c46f69a0dc2539c0cca8a7f737a5a1e20a351d630611ce0809504f824daa7e36f4b9d0",
-  "engines": {
-    "node": "24.x",
-    "pnpm": ">=12.31.0"
-  },
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": ">=12.31.0",
-      "onFail": "error"
-    }
-  }
+	"name": "portfolio",
+	"version": "0.1.0",
+	"private": true,
+	"scripts": {
+		"dev": "next dev",
+		"build": "next build",
+		"start": "next start",
+		"lint": "biome check",
+		"format": "biome check --write"
+	},
+	"dependencies": {
+		"@radix-ui/react-icons": "^1.3.2",
+		"@stitches/react": "^1.2.8",
+		"lucide-react": "^1.96.0",
+		"moment": "^2.31.0",
+		"motion": "^15.0.3",
+		"next": "16.5.3",
+		"react": "19.3.1",
+		"react-dom": "19.3.1"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.6.12",
+		"@types/node": "^24.19.5",
+		"@types/react": "19.3.4",
+		"@types/react-dom": "19.3.0",
+		"typescript": "^7.1.2"
+	},
+	"packageManager": "pnpm@12.31.0+sha512.90cdfee8c65ef9820815252693b0ca14d16bb15283fb5729d82b37dc33c46f69a0dc2539c0cca8a7f737a5a1e20a351d630611ce0809504f824daa7e36f4b9d0",
+	"engines": {
+		"node": "24.x",
+		"pnpm": ">=12.31.0"
+	},
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": ">=12.31.0",
+			"onFail": "error"
+		}
+	}
 }
